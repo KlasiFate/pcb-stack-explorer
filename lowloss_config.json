@@ -1,0 +1,32 @@
+{
+  "target_ohm": 85.0,
+  "width_min_um": 100,
+  "width_max_um": 280,
+  "gap_min_um": 100,
+  "gap_step_um": 10,
+  "pair_width_max_um": 950,
+  "frequencies_ghz": [
+    8,
+    10,
+    12.9,
+    16
+  ],
+  "nominal_board_mm": 1.6,
+  "include_2mm_reference": false,
+  "inner_copper_min_oz": 2.0,
+  "inner_finished_target_um": 70.0,
+  "allowed_outer_copper_um": [
+    30,
+    35,
+    70
+  ],
+  "temperature_c": 20.0,
+  "roughness_um": 0.0,
+  "mask": "none",
+  "etch_top_narrowing_per_35um_copper_um": 17.78,
+  "mesh_step_um": 2,
+  "mesh_extent_h": 16.0,
+  "impedance_fit_tolerance_ohm": 0.025,
+  "scenario_df": [],
+  "df_policy": "construction-specific frequency interpolation; endpoint frozen outside source range and explicitly tagged"
+}

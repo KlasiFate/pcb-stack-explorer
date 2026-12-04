@@ -1,0 +1,41 @@
+{
+  "browser": "140.0.7339.16",
+  "rows": 3225,
+  "checks": [
+    "All 3225 rows render and interactive initialization completes",
+    "Header clicks sort W in both directions, with visible and accessible indicators",
+    "Shift-click adds/toggles secondary and tertiary keys; selectors and headers stay synchronized",
+    "Material, copper, frequency and loss controls change the visible rows",
+    "Mouse/keyboard row selection opens geometry and layers; close works",
+    "Plot point click opens the corresponding variant",
+    "CSV button produces a real download with every filtered row",
+    "Empty filters recover; table reset restores default ordering and all rows"
+  ],
+  "errors": [],
+  "timings": [
+    {
+      "action": "width",
+      "ms": 1739
+    },
+    {
+      "action": "width",
+      "ms": 2822
+    },
+    {
+      "action": "total_round",
+      "ms": 1350
+    },
+    {
+      "action": "Shift+width",
+      "ms": 1231
+    },
+    {
+      "action": "Shift+gap",
+      "ms": 1485
+    },
+    {
+      "action": "Shift+gap",
+      "ms": 1425
+    }
+  ]
+}

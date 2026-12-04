@@ -1,0 +1,13 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "date": "2026-12-04",
+  "profiles": 224,
+  "stack_outer_candidates": 256,
+  "nominal_recipes": 7377,
+  "feasible_stack_geometries": 3225,
+  "max_validation_delta_z_ohm": 0.10444419796500881,
+  "max_validation_delta_loss_percent": 0.0863095614657694
+}

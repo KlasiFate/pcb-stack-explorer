@@ -1,0 +1,1592 @@
+[
+  {
+    "profile_id": "e5e5226534c721f4dedd",
+    "case": "original",
+    "w_um": 276.05112002613714,
+    "s_um": 110.0,
+    "cu_um": 35.0,
+    "h_um": 182.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 84.99999881692143,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.763979720880907,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 922.3820245291981,
+        "layer_k_df_db_m": [
+          137.38426729914153,
+          784.9977572300565
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.223820245291982,
+            "total_db_m": 16.98779996617289
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 13.835730367937972,
+            "total_db_m": 21.599710088818878
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.447640490583964,
+            "total_db_m": 26.211620211464872
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.85903149573162,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1487.3410145533321,
+        "layer_k_df_db_m": [
+          221.53213101986574,
+          1265.8088835334663
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 14.873410145533322,
+            "total_db_m": 24.73244164126494
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 22.31011521829998,
+            "total_db_m": 32.1691467140316
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 29.746820291066644,
+            "total_db_m": 39.60585178679826
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.979925419259457,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1844.7640490583963,
+        "layer_k_df_db_m": [
+          274.76853459828305,
+          1569.995514460113
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.447640490583964,
+            "total_db_m": 29.427565909843423
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 27.671460735875943,
+            "total_db_m": 38.6513861551354
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 36.89528098116793,
+            "total_db_m": 47.87520640042739
+          }
+        ]
+      }
+    ],
+    "nodes": 46655,
+    "max_residual": 1.7789222787885437e-15,
+    "energy_sum": 0.9999999999999822
+  },
+  {
+    "profile_id": "e5e5226534c721f4dedd",
+    "case": "half_mesh_step",
+    "w_um": 276.05112002613714,
+    "s_um": 110.0,
+    "cu_um": 35.0,
+    "h_um": 182.5,
+    "mesh_um": 0.5,
+    "extent_h": 16.0,
+    "z_ohm": 85.04946773057536,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.764375458272773,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 921.840524661946,
+        "layer_k_df_db_m": [
+          137.36197122941613,
+          784.4785534325299
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.21840524661946,
+            "total_db_m": 16.98278070489223
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 13.82760786992919,
+            "total_db_m": 21.591983328201962
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.43681049323892,
+            "total_db_m": 26.201185951511693
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.859534019894577,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1486.4678460173882,
+        "layer_k_df_db_m": [
+          221.49617860743354,
+          1264.9716674099545
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 14.864678460173883,
+            "total_db_m": 24.72421248006846
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 22.297017690260823,
+            "total_db_m": 32.1565517101554
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 29.729356920347765,
+            "total_db_m": 39.588890940242344
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.980485076446172,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1843.681049323892,
+        "layer_k_df_db_m": [
+          274.72394245883225,
+          1568.9571068650598
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.43681049323892,
+            "total_db_m": 29.41729556968509
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 27.65521573985838,
+            "total_db_m": 38.63570081630455
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 36.87362098647784,
+            "total_db_m": 47.85410606292401
+          }
+        ]
+      }
+    ],
+    "nodes": 71815,
+    "max_residual": 1.993328867338986e-15,
+    "energy_sum": 0.9999999999999807
+  },
+  {
+    "profile_id": "e5e5226534c721f4dedd",
+    "case": "double_domain",
+    "w_um": 276.05112002613714,
+    "s_um": 110.0,
+    "cu_um": 35.0,
+    "h_um": 182.5,
+    "mesh_um": 1.0,
+    "extent_h": 32.0,
+    "z_ohm": 85.00208303365147,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.763496897309638,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 922.4073345573186,
+        "layer_k_df_db_m": [
+          137.39032195315238,
+          785.0170126041662
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.224073345573187,
+            "total_db_m": 16.987570242882825
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 13.836110018359777,
+            "total_db_m": 21.599606915669415
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.448146691146373,
+            "total_db_m": 26.211643588456013
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.858418385836034,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1487.3818269736767,
+        "layer_k_df_db_m": [
+          221.54189414945827,
+          1265.8399328242183
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 14.873818269736766,
+            "total_db_m": 24.732236655572798
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 22.31072740460515,
+            "total_db_m": 32.169145790441185
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 29.747636539473532,
+            "total_db_m": 39.606054925309564
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.979242603616736,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1844.8146691146371,
+        "layer_k_df_db_m": [
+          274.78064390630476,
+          1570.0340252083324
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.448146691146373,
+            "total_db_m": 29.42738929476311
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 27.672220036719555,
+            "total_db_m": 38.65146264033629
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 36.89629338229275,
+            "total_db_m": 47.87553598590948
+          }
+        ]
+      }
+    ],
+    "nodes": 78399,
+    "max_residual": 1.9044804955724283e-15,
+    "energy_sum": 0.9999999999999772
+  },
+  {
+    "profile_id": "e5e5226534c721f4dedd",
+    "case": "half_recession",
+    "w_um": 276.05112002613714,
+    "s_um": 110.0,
+    "cu_um": 35.0,
+    "h_um": 182.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 84.99999881692143,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.763971777801605,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 922.3820245291981,
+        "layer_k_df_db_m": [
+          137.38426729914153,
+          784.9977572300565
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.223820245291982,
+            "total_db_m": 16.987792023093586
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 13.835730367937972,
+            "total_db_m": 21.599702145739577
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.447640490583964,
+            "total_db_m": 26.21161226838557
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.859021409271863,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1487.3410145533321,
+        "layer_k_df_db_m": [
+          221.53213101986574,
+          1265.8088835334663
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 14.873410145533322,
+            "total_db_m": 24.732431554805185
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 22.31011521829998,
+            "total_db_m": 32.169136627571845
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 29.746820291066644,
+            "total_db_m": 39.60584170033851
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.979914186048982,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1844.7640490583963,
+        "layer_k_df_db_m": [
+          274.76853459828305,
+          1569.995514460113
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.447640490583964,
+            "total_db_m": 29.427554676632944
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 27.671460735875943,
+            "total_db_m": 38.651374921924926
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 36.89528098116793,
+            "total_db_m": 47.87519516721691
+          }
+        ]
+      }
+    ],
+    "nodes": 46655,
+    "max_residual": 1.7789222787885437e-15,
+    "energy_sum": 0.9999999999999822
+  },
+  {
+    "profile_id": "e5e5226534c721f4dedd",
+    "case": "rectangular_copper_sensitivity",
+    "w_um": 276.05112002613714,
+    "s_um": 110.0,
+    "cu_um": 35.0,
+    "h_um": 182.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 83.24880995534636,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.676910467814054,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 904.5090192294874,
+        "layer_k_df_db_m": [
+          135.3097791374555,
+          769.1992400920319
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.045090192294875,
+            "total_db_m": 16.72200066010893
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 13.567635288442311,
+            "total_db_m": 21.244545756256365
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.09018038458975,
+            "total_db_m": 25.767090852403804
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.748467256880346,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1458.5207935075487,
+        "layer_k_df_db_m": [
+          218.18701885914703,
+          1240.3337746484017
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 14.585207935075488,
+            "total_db_m": 24.333675191955834
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 21.877811902613228,
+            "total_db_m": 31.626279159493574
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 29.170415870150975,
+            "total_db_m": 38.91888312703132
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.856790900706617,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1809.0180384589748,
+        "layer_k_df_db_m": [
+          270.619558274911,
+          1538.3984801840638
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.09018038458975,
+            "total_db_m": 28.946971285296367
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 27.135270576884622,
+            "total_db_m": 37.992061477591236
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 36.1803607691795,
+            "total_db_m": 47.037151669886114
+          }
+        ]
+      }
+    ],
+    "nodes": 46655,
+    "max_residual": 1.7254327699246884e-15,
+    "energy_sum": 0.9999999999999782
+  },
+  {
+    "profile_id": "d17766cfed6ea815bd61",
+    "case": "original",
+    "w_um": 279.1092857020952,
+    "s_um": 260.0,
+    "cu_um": 70.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 85.00001596751028,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 6.498354423467567,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 954.61961346116,
+        "layer_k_df_db_m": [
+          268.66019500609855,
+          685.9594184550615
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.5461961346116,
+            "total_db_m": 16.044550558079166
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.3192942019174,
+            "total_db_m": 20.817648625384965
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.0923922692232,
+            "total_db_m": 25.590746692690768
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 8.251886691445982,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1539.3241267061208,
+        "layer_k_df_db_m": [
+          433.2145644473339,
+          1106.1095622587868
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.393241267061208,
+            "total_db_m": 23.64512795850719
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.08986190059181,
+            "total_db_m": 31.341748592037792
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.786482534122417,
+            "total_db_m": 39.0383692255684
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 9.19006095877503,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1909.23922692232,
+        "layer_k_df_db_m": [
+          537.3203900121971,
+          1371.918836910123
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.0923922692232,
+            "total_db_m": 28.282453227998232
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.6385884038348,
+            "total_db_m": 37.82864936260983
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.1847845384464,
+            "total_db_m": 47.37484549722143
+          }
+        ]
+      }
+    ],
+    "nodes": 50175,
+    "max_residual": 2.207052262287364e-15,
+    "energy_sum": 0.999999999999994
+  },
+  {
+    "profile_id": "d17766cfed6ea815bd61",
+    "case": "half_mesh_step",
+    "w_um": 279.1092857020952,
+    "s_um": 260.0,
+    "cu_um": 70.0,
+    "h_um": 137.5,
+    "mesh_um": 0.5,
+    "extent_h": 16.0,
+    "z_ohm": 85.03200717241872,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 6.498488806292426,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 954.1604840380687,
+        "layer_k_df_db_m": [
+          268.56074063945937,
+          685.5997433986093
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.541604840380687,
+            "total_db_m": 16.040093646673114
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.31240726057103,
+            "total_db_m": 20.810896066863457
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.083209680761374,
+            "total_db_m": 25.5816984870538
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 8.25205733646959,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1538.583780511386,
+        "layer_k_df_db_m": [
+          433.05419428112833,
+          1105.5295862302578
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.38583780511386,
+            "total_db_m": 23.63789514158345
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.07875670767079,
+            "total_db_m": 31.330814044140382
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.77167561022772,
+            "total_db_m": 39.02373294669731
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 9.190251004788497,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1908.3209680761374,
+        "layer_k_df_db_m": [
+          537.1214812789187,
+          1371.1994867972187
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.083209680761374,
+            "total_db_m": 28.27346068554987
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.62481452114206,
+            "total_db_m": 37.81506552593056
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.16641936152275,
+            "total_db_m": 47.35667036631125
+          }
+        ]
+      }
+    ],
+    "nodes": 77825,
+    "max_residual": 2.524802821596656e-15,
+    "energy_sum": 0.9999999999999718
+  },
+  {
+    "profile_id": "d17766cfed6ea815bd61",
+    "case": "double_domain",
+    "w_um": 279.1092857020952,
+    "s_um": 260.0,
+    "cu_um": 70.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 32.0,
+    "z_ohm": 85.00920745930524,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 6.495316798224019,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 954.7331319605397,
+        "layer_k_df_db_m": [
+          268.6985855016502,
+          686.0345464588895
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.547331319605398,
+            "total_db_m": 16.042648117829415
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.320996979408095,
+            "total_db_m": 20.816313777632114
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.094662639210796,
+            "total_db_m": 25.589979437434813
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 8.248029385782518,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1539.5071752863707,
+        "layer_k_df_db_m": [
+          433.2764691214111,
+          1106.2307061649597
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.395071752863707,
+            "total_db_m": 23.643101138646223
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.09260762929556,
+            "total_db_m": 31.34063701507808
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.790143505727414,
+            "total_db_m": 39.03817289150993
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 9.185765107958197,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1909.4662639210794,
+        "layer_k_df_db_m": [
+          537.3971710033004,
+          1372.069092917779
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.094662639210796,
+            "total_db_m": 28.280427747168993
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.64199395881619,
+            "total_db_m": 37.82775906677439
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.18932527842159,
+            "total_db_m": 47.37509038637979
+          }
+        ]
+      }
+    ],
+    "nodes": 82943,
+    "max_residual": 2.3291345817839805e-15,
+    "energy_sum": 0.9999999999999889
+  },
+  {
+    "profile_id": "d17766cfed6ea815bd61",
+    "case": "half_recession",
+    "w_um": 279.1092857020952,
+    "s_um": 260.0,
+    "cu_um": 70.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 85.00001596751028,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 6.498351289740607,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 954.61961346116,
+        "layer_k_df_db_m": [
+          268.66019500609855,
+          685.9594184550615
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.5461961346116,
+            "total_db_m": 16.044547424352206
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.3192942019174,
+            "total_db_m": 20.817645491658006
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.0923922692232,
+            "total_db_m": 25.59074355896381
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 8.251882712106273,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1539.3241267061208,
+        "layer_k_df_db_m": [
+          433.2145644473339,
+          1106.1095622587868
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.393241267061208,
+            "total_db_m": 23.64512397916748
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.08986190059181,
+            "total_db_m": 31.341744612698083
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.786482534122417,
+            "total_db_m": 39.03836524622869
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 9.19005652701586,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1909.23922692232,
+        "layer_k_df_db_m": [
+          537.3203900121971,
+          1371.918836910123
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.0923922692232,
+            "total_db_m": 28.28244879623906
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.6385884038348,
+            "total_db_m": 37.82864493085066
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.1847845384464,
+            "total_db_m": 47.37484106546226
+          }
+        ]
+      }
+    ],
+    "nodes": 50175,
+    "max_residual": 2.207052262287364e-15,
+    "energy_sum": 0.999999999999994
+  },
+  {
+    "profile_id": "d17766cfed6ea815bd61",
+    "case": "rectangular_copper_sensitivity",
+    "w_um": 279.1092857020952,
+    "s_um": 260.0,
+    "cu_um": 70.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 83.04264167031843,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 6.217270244603254,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 934.7637476363691,
+        "layer_k_df_db_m": [
+          264.738914472305,
+          670.024833164064
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.34763747636369,
+            "total_db_m": 15.564907720966945
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.021456214545536,
+            "total_db_m": 20.23872645914879
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 18.69527495272738,
+            "total_db_m": 24.912545197330637
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 7.894954052258111,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1507.3065430636452,
+        "layer_k_df_db_m": [
+          426.89149958659186,
+          1080.4150434770534
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.073065430636452,
+            "total_db_m": 22.96801948289456
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 22.609598145954678,
+            "total_db_m": 30.50455219821279
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.146130861272905,
+            "total_db_m": 38.041084913531016
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 8.792547900856613,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1869.5274952727382,
+        "layer_k_df_db_m": [
+          529.47782894461,
+          1340.049666328128
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 18.69527495272738,
+            "total_db_m": 27.487822853583992
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.04291242909107,
+            "total_db_m": 36.835460329947686
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 37.39054990545476,
+            "total_db_m": 46.18309780631137
+          }
+        ]
+      }
+    ],
+    "nodes": 50175,
+    "max_residual": 2.1296650595357185e-15,
+    "energy_sum": 0.9999999999999877
+  },
+  {
+    "profile_id": "bfdcddd63102ff0091d5",
+    "case": "original",
+    "w_um": 278.20692138556933,
+    "s_um": 180.0,
+    "cu_um": 35.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 85.00016451386902,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.441395804359062,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 968.0511403079731,
+        "layer_k_df_db_m": [
+          255.22501511723527,
+          712.8261251907379
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.680511403079732,
+            "total_db_m": 17.121907207438795
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.520767104619596,
+            "total_db_m": 21.96216290897866
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.361022806159465,
+            "total_db_m": 26.802418610518526
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.449400725515689,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1560.9824637466068,
+        "layer_k_df_db_m": [
+          411.55033687654185,
+          1149.4321268700648
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.609824637466067,
+            "total_db_m": 25.059225362981756
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.4147369561991,
+            "total_db_m": 32.86413768171479
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 31.219649274932134,
+            "total_db_m": 40.669050000447825
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.523722869510836,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1936.1022806159463,
+        "layer_k_df_db_m": [
+          510.45003023447055,
+          1425.6522503814758
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.361022806159465,
+            "total_db_m": 29.884745675670302
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 29.04153420923919,
+            "total_db_m": 39.56525707875003
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.72204561231893,
+            "total_db_m": 49.245768481829764
+          }
+        ]
+      }
+    ],
+    "nodes": 44485,
+    "max_residual": 1.8051650604691606e-15,
+    "energy_sum": 0.9999999999999938
+  },
+  {
+    "profile_id": "bfdcddd63102ff0091d5",
+    "case": "half_mesh_step",
+    "w_um": 278.20692138556933,
+    "s_um": 180.0,
+    "cu_um": 35.0,
+    "h_um": 137.5,
+    "mesh_um": 0.5,
+    "extent_h": 16.0,
+    "z_ohm": 85.03885234532154,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.443565307162462,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 967.5833671611689,
+        "layer_k_df_db_m": [
+          255.15162857250587,
+          712.431738588663
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.67583367161169,
+            "total_db_m": 17.11939897877415
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.513750507417534,
+            "total_db_m": 21.957315814579996
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.35166734322338,
+            "total_db_m": 26.79523265038584
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.452155652400837,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1560.228179547385,
+        "layer_k_df_db_m": [
+          411.4320010731658,
+          1148.7961784742192
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.60228179547385,
+            "total_db_m": 25.054437447874687
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.403422693210775,
+            "total_db_m": 32.85557834561161
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 31.2045635909477,
+            "total_db_m": 40.65671924334853
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.526791009799009,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1935.1667343223378,
+        "layer_k_df_db_m": [
+          510.30325714501174,
+          1424.863477177326
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.35166734322338,
+            "total_db_m": 29.87845835302239
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 29.027501014835067,
+            "total_db_m": 39.55429202463408
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.70333468644676,
+            "total_db_m": 49.230125696245764
+          }
+        ]
+      }
+    ],
+    "nodes": 69671,
+    "max_residual": 2.048216150212951e-15,
+    "energy_sum": 0.9999999999999702
+  },
+  {
+    "profile_id": "bfdcddd63102ff0091d5",
+    "case": "double_domain",
+    "w_um": 278.20692138556933,
+    "s_um": 180.0,
+    "cu_um": 35.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 32.0,
+    "z_ohm": 85.00592451810634,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.439443938525775,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 968.1235563046276,
+        "layer_k_df_db_m": [
+          255.2492271485182,
+          712.8743291561094
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.681235563046277,
+            "total_db_m": 17.120679501572052
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.521853344569415,
+            "total_db_m": 21.961297283095192
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.362471126092554,
+            "total_db_m": 26.801915064618328
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.44692216330692,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1561.0992345412124,
+        "layer_k_df_db_m": [
+          411.58937877698565,
+          1149.5098557642268
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.610992345412123,
+            "total_db_m": 25.057914508719044
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.416488518118186,
+            "total_db_m": 32.86341068142511
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 31.221984690824247,
+            "total_db_m": 40.668906854131166
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.520962514377468,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1936.2471126092553,
+        "layer_k_df_db_m": [
+          510.4984542970364,
+          1425.7486583122188
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.362471126092554,
+            "total_db_m": 29.883433640470024
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 29.04370668913883,
+            "total_db_m": 39.564669203516296
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.72494225218511,
+            "total_db_m": 49.245904766562575
+          }
+        ]
+      }
+    ],
+    "nodes": 75589,
+    "max_residual": 1.7704204452637878e-15,
+    "energy_sum": 0.9999999999999934
+  },
+  {
+    "profile_id": "bfdcddd63102ff0091d5",
+    "case": "half_recession",
+    "w_um": 278.20692138556933,
+    "s_um": 180.0,
+    "cu_um": 35.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 85.00016451386902,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.4413887804639876,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 968.0511403079731,
+        "layer_k_df_db_m": [
+          255.22501511723527,
+          712.8261251907379
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.680511403079732,
+            "total_db_m": 17.12190018354372
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.520767104619596,
+            "total_db_m": 21.962155885083583
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.361022806159465,
+            "total_db_m": 26.802411586623453
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.449391806275138,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1560.9824637466068,
+        "layer_k_df_db_m": [
+          411.55033687654185,
+          1149.4321268700648
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.609824637466067,
+            "total_db_m": 25.059216443741207
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.4147369561991,
+            "total_db_m": 32.86412876247424
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 31.219649274932134,
+            "total_db_m": 40.66904108120727
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.52371293622316,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1936.1022806159463,
+        "layer_k_df_db_m": [
+          510.45003023447055,
+          1425.6522503814758
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.361022806159465,
+            "total_db_m": 29.884735742382624
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 29.04153420923919,
+            "total_db_m": 39.56524714546235
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.72204561231893,
+            "total_db_m": 49.245758548542085
+          }
+        ]
+      }
+    ],
+    "nodes": 44485,
+    "max_residual": 1.8051650604691606e-15,
+    "energy_sum": 0.9999999999999938
+  },
+  {
+    "profile_id": "bfdcddd63102ff0091d5",
+    "case": "rectangular_copper_sensitivity",
+    "w_um": 278.20692138556933,
+    "s_um": 180.0,
+    "cu_um": 35.0,
+    "h_um": 137.5,
+    "mesh_um": 1.0,
+    "extent_h": 16.0,
+    "z_ohm": 83.77342245163231,
+    "losses": [
+      {
+        "frequency_ghz": 8.0,
+        "copper_db_m": 7.223149450625014,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 955.4485035104012,
+        "layer_k_df_db_m": [
+          252.93847526894598,
+          702.5100282414552
+        ],
+        "skin_um": 0.7388287195778835,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 9.554485035104012,
+            "total_db_m": 16.777634485729024
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 14.331727552656018,
+            "total_db_m": 21.55487700328103
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 19.108970070208024,
+            "total_db_m": 26.33211952083304
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 12.9,
+        "copper_db_m": 9.17226222790915,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1540.660711910522,
+        "layer_k_df_db_m": [
+          407.8632913711754,
+          1132.7974205393466
+        ],
+        "skin_um": 0.5818270484773836,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 15.40660711910522,
+            "total_db_m": 24.57886934701437
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 23.10991067865783,
+            "total_db_m": 32.28217290656698
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 30.81321423821044,
+            "total_db_m": 39.985476466119586
+          }
+        ]
+      },
+      {
+        "frequency_ghz": 16.0,
+        "copper_db_m": 10.215075916121666,
+        "dielectric_db_m": null,
+        "total_db_m": null,
+        "df_status": "unknown_at_frequency",
+        "k_df_db_m": 1910.8970070208024,
+        "layer_k_df_db_m": [
+          505.87695053789196,
+          1405.0200564829104
+        ],
+        "skin_um": 0.5224307977488956,
+        "sensitivity": [
+          {
+            "assumed_df_all_plies": 0.01,
+            "dielectric_db_m": 19.108970070208024,
+            "total_db_m": 29.32404598632969
+          },
+          {
+            "assumed_df_all_plies": 0.015,
+            "dielectric_db_m": 28.663455105312035,
+            "total_db_m": 38.8785310214337
+          },
+          {
+            "assumed_df_all_plies": 0.02,
+            "dielectric_db_m": 38.21794014041605,
+            "total_db_m": 48.43301605653771
+          }
+        ]
+      }
+    ],
+    "nodes": 44485,
+    "max_residual": 1.7299721953153392e-15,
+    "energy_sum": 0.9999999999999813
+  }
+]

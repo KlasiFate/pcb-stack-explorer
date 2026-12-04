@@ -1,0 +1,2478 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "purpose": "Construction-specific low-loss N-version Panasonic materials, conditional for copper70 and JLC supply.",
+  "sources": [
+    {
+      "id": "megtron7n",
+      "url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "snapshot": "megtron7n.pdf",
+      "title": "Laminate R-5785(N), Prepreg R-5680(N)",
+      "document_number": "21063027",
+      "document_date": "2021-06",
+      "frequency_ghz": [
+        1,
+        6,
+        12,
+        18,
+        23
+      ],
+      "sha256": "cdcb045f7af669c75859639a7dac87a1ce6d706f465ca6b8a655ce391db4a6d0",
+      "verified_date": "2026-12-04",
+      "table_pages": {
+        "core_dk": 3,
+        "core_df": 4,
+        "prepreg_dk": 5,
+        "prepreg_df": 6
+      },
+      "screenshot_verified_pages": [
+        5,
+        6
+      ],
+      "screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n",
+      "url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "snapshot": "megtron6n.pdf",
+      "title": "Laminate R-5775(N), Prepreg R-5670(N)",
+      "document_number": "22040130",
+      "document_date": "2022-04",
+      "frequency_ghz": [
+        1,
+        13,
+        24
+      ],
+      "sha256": "67e17c30788aa9b7fb50e668dc6f8da05b9dbff91794cbb4980dba65ae1d5763",
+      "verified_date": "2026-12-04",
+      "table_pages": {
+        "core_dk": 3,
+        "core_df": 4,
+        "prepreg_dk": 5,
+        "prepreg_df": 6
+      },
+      "screenshot_verified_pages": [
+        5,
+        6
+      ],
+      "screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    }
+  ],
+  "materials": {
+    "megtron7n": {
+      "name": "Panasonic MEGTRON7(N), Low-Dk glass",
+      "manufacturer": "Panasonic",
+      "laminate_part": "R-5785(N)",
+      "prepreg_part": "R-5680(N)",
+      "manufacturer_status": "Construction-specific nominal thickness and typical electrical tables confirmed",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "manufacturer_copper_oz": null,
+      "manufacturer_copper_um": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "copper_combination_note": "The datasheet only reports a peel-strength test with 1 oz H-VLP copper on a 0.750 mm sample. This is not a standard copper offering or proof of 2 oz/70 um availability for any listed construction.",
+      "copper_test_reference": {
+        "source_page": 2,
+        "copper_oz": 1,
+        "foil_type": "H-VLP",
+        "sample_thickness_um": 750,
+        "role": "peel strength test condition only"
+      },
+      "jlc_supply_status": "unconfirmed",
+      "jlc_full_6l_stack_status": "proposed_unconfirmed",
+      "exact_construction_copper_matrix_confirmed": false,
+      "same_family_prepreg": true,
+      "family_version_note": "Only the explicitly named N laminate/prepreg pair in this PDF is represented. No K, G, E or newer product-name substitution is assumed."
+    },
+    "megtron6n": {
+      "name": "Panasonic MEGTRON6(N), Low-Dk glass",
+      "manufacturer": "Panasonic",
+      "laminate_part": "R-5775(N)",
+      "prepreg_part": "R-5670(N)",
+      "manufacturer_status": "Construction-specific nominal thickness and typical electrical tables confirmed",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "manufacturer_copper_oz": null,
+      "manufacturer_copper_um": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "copper_combination_note": "The datasheet only reports a peel-strength test with 1 oz H-VLP copper on a 0.750 mm sample. This is not a standard copper offering or proof of 2 oz/70 um availability for any listed construction.",
+      "copper_test_reference": {
+        "source_page": 2,
+        "copper_oz": 1,
+        "foil_type": "H-VLP",
+        "sample_thickness_um": 750,
+        "role": "peel strength test condition only"
+      },
+      "jlc_supply_status": "unconfirmed",
+      "jlc_full_6l_stack_status": "proposed_unconfirmed",
+      "exact_construction_copper_matrix_confirmed": false,
+      "same_family_prepreg": true,
+      "family_version_note": "Only the explicitly named N laminate/prepreg pair in this PDF is represented. No K, G, E or newer product-name substitution is assumed."
+    }
+  },
+  "components": [
+    {
+      "id": "megtron7n-prepreg-1027-rc77-49um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1027 RC77%",
+      "glass_style": "1027",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 49,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.09,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1035-rc72-60um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC72%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 72,
+      "nominal_thickness_um": 60,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.15,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.14,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.14,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.14,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.14,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1035-rc75-68um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC75%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 75,
+      "nominal_thickness_um": 68,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.11,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.1,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.1,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1035-rc77-74um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC77%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 74,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.09,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1080-rc66-77um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1080 RC66%",
+      "glass_style": "1080",
+      "glass_plies": null,
+      "resin_content_percent": 66,
+      "nominal_thickness_um": 77,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.23,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.22,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1080-rc70-87um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1080 RC70%",
+      "glass_style": "1080",
+      "glass_plies": null,
+      "resin_content_percent": 70,
+      "nominal_thickness_um": 87,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.18,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.17,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1080-rc74-102um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1080 RC74%",
+      "glass_style": "1080",
+      "glass_plies": null,
+      "resin_content_percent": 74,
+      "nominal_thickness_um": 102,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.12,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.12,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.12,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1080-rc77-115um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1080 RC77%",
+      "glass_style": "1080",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 115,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.09,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1078-rc66-77um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC66%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 66,
+      "nominal_thickness_um": 77,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.23,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.22,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.21,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1078-rc70-89um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC70%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 70,
+      "nominal_thickness_um": 89,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.18,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.17,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1078-rc74-104um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC74%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 74,
+      "nominal_thickness_um": 104,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.12,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.12,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.12,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.11,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-1078-rc77-118um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC77%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 118,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.09,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.09,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.08,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-3313-rc56-98um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "3313 RC56%",
+      "glass_style": "3313",
+      "glass_plies": null,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 98,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.34,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.34,
+          "df": 0.003,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-3313-rc59-106um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "3313 RC59%",
+      "glass_style": "3313",
+      "glass_plies": null,
+      "resin_content_percent": 59,
+      "nominal_thickness_um": 106,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.32,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.31,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.3,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.3,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.3,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-prepreg-2116-rc58-132um",
+      "material_id": "megtron7n",
+      "kind": "prepreg",
+      "part_number": "R-5680(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2116 RC58%",
+      "glass_style": "2116",
+      "glass_plies": null,
+      "resin_content_percent": 58,
+      "nominal_thickness_um": 132,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.33,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.33,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.33,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.33,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.32,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron7n-p5.png",
+        "megtron7n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron7n-core-2116-rc55-250um",
+      "material_id": "megtron7n",
+      "kind": "core",
+      "part_number": "R-5785(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2x2116",
+      "glass_style": "2116",
+      "glass_plies": 2,
+      "resin_content_percent": 55,
+      "nominal_thickness_um": 250,
+      "datasheet_thickness_mm": 0.25,
+      "datasheet_actual_thickness_mil": 9.8,
+      "datasheet_core_type": 10,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.34,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.34,
+          "df": 0.003,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron7n-core-3313-rc55-300um",
+      "material_id": "megtron7n",
+      "kind": "core",
+      "part_number": "R-5785(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "3x3313",
+      "glass_style": "3313",
+      "glass_plies": 3,
+      "resin_content_percent": 55,
+      "nominal_thickness_um": 300,
+      "datasheet_thickness_mm": 0.3,
+      "datasheet_actual_thickness_mil": 11.8,
+      "datasheet_core_type": 12,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.34,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.34,
+          "df": 0.003,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron7n-core-3313-rc55-400um",
+      "material_id": "megtron7n",
+      "kind": "core",
+      "part_number": "R-5785(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "4x3313",
+      "glass_style": "3313",
+      "glass_plies": 4,
+      "resin_content_percent": 55,
+      "nominal_thickness_um": 400,
+      "datasheet_thickness_mm": 0.4,
+      "datasheet_actual_thickness_mil": 15.7,
+      "datasheet_core_type": 16,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.34,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.34,
+          "df": 0.003,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron7n-core-2116-rc55-500um",
+      "material_id": "megtron7n",
+      "kind": "core",
+      "part_number": "R-5785(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "4x2116",
+      "glass_style": "2116",
+      "glass_plies": 4,
+      "resin_content_percent": 55,
+      "nominal_thickness_um": 500,
+      "datasheet_thickness_mm": 0.5,
+      "datasheet_actual_thickness_mil": 19.7,
+      "datasheet_core_type": 20,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.001,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 6,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 12,
+          "dk": 3.35,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 18,
+          "dk": 3.34,
+          "df": 0.002,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        },
+        {
+          "frequency_ghz": 23,
+          "dk": 3.34,
+          "df": 0.003,
+          "method": "Balanced-Type Circular Disk Resonance Method"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/ipcdatasheet_R-5785(N).pdf",
+      "source_snapshot": "megtron7n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron6n-prepreg-1035-rc72-60um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC72%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 72,
+      "nominal_thickness_um": 60,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.2,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.13,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.13,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1035-rc75-68um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC75%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 75,
+      "nominal_thickness_um": 68,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.16,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.1,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.1,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1035-rc77-74um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1035 RC77%",
+      "glass_style": "1035",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 74,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.13,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.08,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.08,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1078-rc66-77um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC66%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 66,
+      "nominal_thickness_um": 77,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.26,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.2,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.2,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1078-rc70-89um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC70%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 70,
+      "nominal_thickness_um": 89,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.22,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.16,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.16,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1078-rc74-104um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC74%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 74,
+      "nominal_thickness_um": 104,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.17,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.11,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.11,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-1078-rc77-118um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "1078 RC77%",
+      "glass_style": "1078",
+      "glass_plies": null,
+      "resin_content_percent": 77,
+      "nominal_thickness_um": 118,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.13,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.08,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.08,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-2013-rc56-98um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2013 RC56%",
+      "glass_style": "2013",
+      "glass_plies": null,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 98,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-2013-rc59-106um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2013 RC59%",
+      "glass_style": "2013",
+      "glass_plies": null,
+      "resin_content_percent": 59,
+      "nominal_thickness_um": 106,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.29,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.29,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-2116-rc56-125um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2116 RC56%",
+      "glass_style": "2116",
+      "glass_plies": null,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 125,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-prepreg-2116-rc58-132um",
+      "material_id": "megtron6n",
+      "kind": "prepreg",
+      "part_number": "R-5670(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2116 RC58%",
+      "glass_style": "2116",
+      "glass_plies": null,
+      "resin_content_percent": 58,
+      "nominal_thickness_um": 132,
+      "datasheet_thickness_mm": null,
+      "datasheet_actual_thickness_mil": null,
+      "datasheet_core_type": null,
+      "thickness_source_label": "Typical Thickness (um)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.37,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.31,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.31,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 5,
+      "source_pages": {
+        "dk": 5,
+        "df": 6
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": false,
+      "glass_group_screenshot_files": [
+        "megtron6n-p5.png",
+        "megtron6n-p6.png"
+      ]
+    },
+    {
+      "id": "megtron6n-core-2116-rc56-250um",
+      "material_id": "megtron6n",
+      "kind": "core",
+      "part_number": "R-5775(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "2x2116",
+      "glass_style": "2116",
+      "glass_plies": 2,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 250,
+      "datasheet_thickness_mm": 0.25,
+      "datasheet_actual_thickness_mil": 9.8,
+      "datasheet_core_type": 10,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron6n-core-2013-rc56-300um",
+      "material_id": "megtron6n",
+      "kind": "core",
+      "part_number": "R-5775(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "3x2013",
+      "glass_style": "2013",
+      "glass_plies": 3,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 300,
+      "datasheet_thickness_mm": 0.3,
+      "datasheet_actual_thickness_mil": 11.8,
+      "datasheet_core_type": 12,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron6n-core-2013-rc56-400um",
+      "material_id": "megtron6n",
+      "kind": "core",
+      "part_number": "R-5775(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "4x2013",
+      "glass_style": "2013",
+      "glass_plies": 4,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 400,
+      "datasheet_thickness_mm": 0.4,
+      "datasheet_actual_thickness_mil": 15.7,
+      "datasheet_core_type": 16,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    },
+    {
+      "id": "megtron6n-core-2116-rc56-500um",
+      "material_id": "megtron6n",
+      "kind": "core",
+      "part_number": "R-5775(N)",
+      "status": "confirmed_material_nominal",
+      "construction": "4x2116",
+      "glass_style": "2116",
+      "glass_plies": 4,
+      "resin_content_percent": 56,
+      "nominal_thickness_um": 500,
+      "datasheet_thickness_mm": 0.5,
+      "datasheet_actual_thickness_mil": 19.7,
+      "datasheet_core_type": 20,
+      "thickness_source_label": "Actual Thickness (mil, mm)",
+      "thickness_basis": "Manufacturer table nominal/typical geometry. No JLC copper-pattern-dependent pressed geometry or finished-board guarantee.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "frequency_data": [
+        {
+          "frequency_ghz": 1,
+          "dk": 3.4,
+          "df": 0.002,
+          "method": "IPC-TM-650 2.5.5.9"
+        },
+        {
+          "frequency_ghz": 13,
+          "dk": 3.34,
+          "df": 0.0037,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        },
+        {
+          "frequency_ghz": 24,
+          "dk": 3.34,
+          "df": 0.004,
+          "method": "Balanced-type Circular Disk Resonance Method [IEC 63185 (2020)]"
+        }
+      ],
+      "electrical_values_basis": "Typical values; Panasonic expressly states these are not guaranteed values.",
+      "source_url": "https://industrial.panasonic.com/content/data/EM/PDF/CDS_MEGTRON6_R-5775(N)_220401.pdf",
+      "source_snapshot": "megtron6n.pdf",
+      "source_page": 3,
+      "source_pages": {
+        "dk": 3,
+        "df": 4
+      },
+      "source_page_numbering": "PDF page, one-based. Printed folio is PDF page minus one.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "manufacturer_copper_oz_at_family_level": null,
+      "manufacturer_copper_70um_confirmed": false,
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "core_range_250_to_500um": true
+    }
+  ],
+  "counts": {
+    "megtron7n_prepregs": 15,
+    "megtron6n_prepregs": 11,
+    "core_rows_per_material": 4,
+    "all_components": 34
+  },
+  "nominal_illustrations": [],
+  "status_definitions": {
+    "confirmed_material_nominal": "Nominal/typical laminate manufacturer table and frequency-specific values confirmed. No full-stack, selected-foil or JLC availability guarantee."
+  },
+  "global_notes": [
+    "Physical PDF pages 5 and 6 give all 15 MEGTRON7N and 11 MEGTRON6N prepreg rows. Merged glass-style boundaries were checked visually on both Dk and Df pages.",
+    "MEGTRON7N prepreg 1080 RC70 is 87 um; 1078 RC70 is 89 um. Do not merge these distinct cloth styles.",
+    "MEGTRON7N prepreg 3313 RC56 Df rises to 0.003 at 23 GHz; all other listed PP remain 0.002 at 23 GHz. Selected 7N core Df also rises to 0.003 at 23 GHz.",
+    "MEGTRON6N Df is 0.002 at 1 GHz, 0.0037 at 13 GHz and 0.0040 at 24 GHz for all included core/PP rows. Holding 13 GHz Df constant at 16 GHz is not the tabulated model.",
+    "Neither PDF gives a 10 GHz point. Do not create dk_at_10ghz or df_at_10ghz as though tabulated. Any interpolation to 8, 10, 12.9 or 16 GHz is a modelling assumption.",
+    "The 1 GHz point uses IPC-TM-650 2.5.5.9; higher-frequency points use a different circular-disk resonance method. Interpolation across methods is not a measured continuous dispersion curve.",
+    "Prepreg thickness is labelled Typical Thickness. No copper coverage, foil weight, pressure or temperature is associated with each thickness row; final pressed thickness remains unconfirmed.",
+    "Copper peel testing at 1 oz H-VLP is not a copper-weight availability table. These PDFs do not confirm selected 70 um/2 oz foil, foil roughness or a full 6-layer copper70 build.",
+    "The existing JLC factory catalogue, Isola material file and solver are not modified."
+  ]
+}

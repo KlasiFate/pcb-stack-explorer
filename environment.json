@@ -1,0 +1,19 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "timestamp_utc": "2026-12-04T06:37:50.380624+00:00",
+  "validated_unique_geometry_counts_per_study": {
+    "results": 18,
+    "custom-results": 27
+  },
+  "files_sha256": {
+    "config.json": "9eb58f7f96e626682fffaefddf052b017cce2eab1b25f43a86c15e80396aac6f",
+    "sweep.py": "bf6b266b6b23e124c1073b39441204cbf86493a3c313c02366cb940ca3c5d438",
+    "solver/cross_section.py": "8ab875a3e9ee5403777b3dca7f2a2a03fb3c5ab1418a8f13892c21a5a0d188ba",
+    "solver/field_loss.py": "8c4fc57f7fde634fea2b300e3c3dae602a2ec35f45e0502f8cb680817dbdb2e8",
+    "research/factory_catalog.json": "b287a21e4f6ac4dcc253c52afb1600d94ee411974f7556800885bd028852a212",
+    "research/custom_candidates.json": "2b64ecc2e94b661fce14038d0f163d432594308c9f49da421e8f1d361cbc3bc2"
+  }
+}

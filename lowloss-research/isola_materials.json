@@ -1,0 +1,2418 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "purpose": "Manufacturer-confirmed low-loss laminate/prepreg nominal components for conditional six-layer ~1.6 mm custom proposals; separate from JLC standard FR4 factory catalogue.",
+  "status_definitions": {
+    "confirmed_material_nominal": "Confirmed in Isola construction/product offering, with quoted electrical frequency. No JLC procurement or pressed-geometry confirmation.",
+    "proposed_unconfirmed": "Whole-stack nominal arithmetic or ply combination proposed for engineering review."
+  },
+  "sources": [
+    {
+      "id": "astra_dkdf",
+      "url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "snapshot": "astra-mt77-dkdf.pdf",
+      "sha256": "ca3375fda0a364996f987e4aef28cf6a1fef289baf635fa48cd3f17ae823969f",
+      "retrieved_date": "2026-12-04"
+    },
+    {
+      "id": "astra_datasheet",
+      "url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg.pdf",
+      "snapshot": "astra-mt77-datasheet.pdf",
+      "sha256": "e9eeb5321d056aedb100d65eecdacdc13bebb6f5fe3378b46e399b39895c65b0",
+      "retrieved_date": "2026-12-04"
+    },
+    {
+      "id": "astra_processing",
+      "url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg_Processing_Guide_new.pdf",
+      "snapshot": "astra-mt77-processing-guide.pdf",
+      "sha256": "91195e61c3794f80b5d35eacb910e5eadf5dab03687bc0815c6edf0355c85000",
+      "retrieved_date": "2026-12-04"
+    },
+    {
+      "id": "itera_dkdf",
+      "url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "snapshot": "itera-mt40-dkdf.pdf",
+      "sha256": "063efac354655d0088b184b5c91afaf924fd0468e6dc9f599491f617e0f473e2",
+      "retrieved_date": "2026-12-04"
+    },
+    {
+      "id": "itera_datasheet",
+      "url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40.pdf",
+      "snapshot": "itera-mt40-datasheet.pdf",
+      "sha256": "b010e1f5985f27265b0bfce9cf3b90f5dcb9dadd904ae4cb5fc4f718f5fe4a2c",
+      "retrieved_date": "2026-12-04"
+    }
+  ],
+  "materials": {
+    "astra_mt77": {
+      "name": "Isola Astra MT77",
+      "manufacturer": "Isola",
+      "manufacturer_status": "Laminate and same-family prepreg catalogue confirmed",
+      "manufacturer_copper_oz": [
+        0.5,
+        1,
+        2
+      ],
+      "manufacturer_copper_um": [
+        18,
+        35,
+        70
+      ],
+      "manufacturer_copper_source": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg.pdf",
+      "manufacturer_copper_source_page": 1,
+      "manufacturer_foil_types": [
+        "HVLP (VLP2)",
+        "embedded resistor foil"
+      ],
+      "hvlp_family_rz_jis_max_um": 2.5,
+      "copper_combination_note": "Datasheet separately lists foil types and weights. Exact core thickness/construction/RC with 2 oz HVLP foil is not a published cross-matrix and must be specified and confirmed when ordering.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_full_6l_stack_status": "proposed_unconfirmed",
+      "prepreg_compatibility": "Own Astra MT77 prepreg is explicitly offered and its processing guide covers bonding multilayer boards; no third-party bondply substitution is required or assumed.",
+      "core_glass_style_rc_note": "Astra thickness-specific core table does not disclose glass construction or resin content; leave null.",
+      "dk_method_family_datasheet": "IPC-TM-650 2.5.5.5",
+      "df_method_family_datasheet": "Bereskin Stripline",
+      "construction_table_revision": "D, 2024-05-21",
+      "datasheet_footer_date": "2026-11-18"
+    },
+    "itera_mt40": {
+      "name": "Isola I-Tera MT40",
+      "manufacturer": "Isola",
+      "manufacturer_status": "Laminate and same-family prepreg catalogue confirmed",
+      "manufacturer_copper_oz": [
+        0.5,
+        1,
+        2
+      ],
+      "manufacturer_copper_um": [
+        18,
+        35,
+        70
+      ],
+      "manufacturer_copper_source": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40.pdf",
+      "manufacturer_copper_source_page": 1,
+      "manufacturer_foil_types": [
+        "HVLP (VLP2)",
+        "RTF (Reverse Treat Foil)",
+        "embedded resistor foil"
+      ],
+      "hvlp_family_rz_jis_max_um": 2.5,
+      "copper_combination_note": "Datasheet separately lists foil types and weights. Exact core thickness/construction/RC with 2 oz HVLP foil must be specified and confirmed when ordering.",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_full_6l_stack_status": "proposed_unconfirmed",
+      "prepreg_compatibility": "Own I-Tera MT40 prepreg is explicitly offered for multilayer and hybrid designs. No different resin family is assumed.",
+      "glass_weave_note": "Construction table revision L states all I-Tera MT40 glass is spread weave in both directions.",
+      "dk_method_family_datasheet": "IPC-TM-650 2.5.5.5",
+      "df_method_family_datasheet": "Bereskin Stripline",
+      "construction_table_revision": "L, 2025-10-24",
+      "datasheet_footer_date": "2026-11-13"
+    }
+  },
+  "components": [
+    {
+      "id": "astra_mt77-core-core-rcNone-12.5mil",
+      "material_id": "astra_mt77",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "Standard; commonly available with best availability per table note",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": null,
+      "glass_style": null,
+      "resin_content_percent": null,
+      "datasheet_thickness_inch": 0.0125,
+      "datasheet_thickness_mm": 0.318,
+      "nominal_thickness_um": 318.0,
+      "exact_inch_conversion_um": 317.5,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.0,
+      "df_at_10ghz": 0.0017,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.0,
+          "df": 0.0017
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "construction_note": "Core table gives standard thickness only; glass style and resin content not specified."
+    },
+    {
+      "id": "astra_mt77-core-core-rcNone-15mil",
+      "material_id": "astra_mt77",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "Standard; commonly available with best availability per table note",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": null,
+      "glass_style": null,
+      "resin_content_percent": null,
+      "datasheet_thickness_inch": 0.015,
+      "datasheet_thickness_mm": 0.381,
+      "nominal_thickness_um": 381.0,
+      "exact_inch_conversion_um": 381.0,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.0,
+      "df_at_10ghz": 0.0017,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.0,
+          "df": 0.0017
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true,
+      "construction_note": "Core table gives standard thickness only; glass style and resin content not specified."
+    },
+    {
+      "id": "astra_mt77-core-core-rcNone-20mil",
+      "material_id": "astra_mt77",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "Standard; commonly available with best availability per table note",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": null,
+      "glass_style": null,
+      "resin_content_percent": null,
+      "datasheet_thickness_inch": 0.02,
+      "datasheet_thickness_mm": 0.508,
+      "nominal_thickness_um": 508.0,
+      "exact_inch_conversion_um": 508.0,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.0,
+      "df_at_10ghz": 0.0017,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.0,
+          "df": 0.0017
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.0,
+          "df": 0.0017
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false,
+      "construction_note": "Core table gives standard thickness only; glass style and resin content not specified.",
+      "metric_rounding_note": "Dk/Df table prints 0.508 mm; product offering summary rounds 20 mil to 0.510 mm. Preserve 0.508 for this construction row."
+    },
+    {
+      "id": "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+      "material_id": "astra_mt77",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1035",
+      "glass_style": "1035",
+      "resin_content_percent": 73.0,
+      "datasheet_thickness_inch": 0.0025,
+      "datasheet_thickness_mm": 0.064,
+      "nominal_thickness_um": 64.0,
+      "exact_inch_conversion_um": 63.5,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 2.97,
+      "df_at_10ghz": 0.0019,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 2.97,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 2.97,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 2.97,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 2.97,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 2.97,
+          "df": 0.0019
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "astra_mt77-prepreg-1067-rc72_0-2.5mil",
+      "material_id": "astra_mt77",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 72.0,
+      "datasheet_thickness_inch": 0.0025,
+      "datasheet_thickness_mm": 0.064,
+      "nominal_thickness_um": 64.0,
+      "exact_inch_conversion_um": 63.5,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 2.98,
+      "df_at_10ghz": 0.0019,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 2.98,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 2.98,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 2.98,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 2.98,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 2.98,
+          "df": 0.0019
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "astra_mt77-prepreg-1067-rc77_0-3.2mil",
+      "material_id": "astra_mt77",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 77.0,
+      "datasheet_thickness_inch": 0.0032,
+      "datasheet_thickness_mm": 0.081,
+      "nominal_thickness_um": 81.0,
+      "exact_inch_conversion_um": 81.28,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 2.91,
+      "df_at_10ghz": 0.0018,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 2.91,
+          "df": 0.0018
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 2.91,
+          "df": 0.0018
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 2.91,
+          "df": 0.0018
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 2.91,
+          "df": 0.0018
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 2.91,
+          "df": 0.0018
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "astra_mt77-prepreg-1078-rc70_0-3.6mil",
+      "material_id": "astra_mt77",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1078",
+      "glass_style": "1078",
+      "resin_content_percent": 70.0,
+      "datasheet_thickness_inch": 0.0036,
+      "datasheet_thickness_mm": 0.091,
+      "nominal_thickness_um": 91.0,
+      "exact_inch_conversion_um": 91.44,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.01,
+      "df_at_10ghz": 0.0019,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.01,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.01,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.01,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.01,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.01,
+          "df": 0.0019
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "astra_mt77-prepreg-1078-rc74_0-4.2mil",
+      "material_id": "astra_mt77",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1078",
+      "glass_style": "1078",
+      "resin_content_percent": 74.0,
+      "datasheet_thickness_inch": 0.0042,
+      "datasheet_thickness_mm": 0.107,
+      "nominal_thickness_um": 107.0,
+      "exact_inch_conversion_um": 106.68,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 2.95,
+      "df_at_10ghz": 0.0019,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 2.95,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 2.95,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 2.95,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 2.95,
+          "df": 0.0019
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 2.95,
+          "df": 0.0019
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg__Dk_Df_Tables.pdf",
+      "source_snapshot": "astra-mt77-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-core-3x3313-rc55_0-12mil",
+      "material_id": "itera_mt40",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "3x3313",
+      "glass_style": null,
+      "resin_content_percent": 55.0,
+      "datasheet_thickness_inch": 0.012,
+      "datasheet_thickness_mm": 0.305,
+      "nominal_thickness_um": 305.0,
+      "exact_inch_conversion_um": 304.8,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.55,
+      "df_at_10ghz": 0.0033,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.55,
+          "df": 0.0033
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.55,
+          "df": 0.0033
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.55,
+          "df": 0.0033
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.55,
+          "df": 0.0033
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.55,
+          "df": 0.0033
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true
+    },
+    {
+      "id": "itera_mt40-core-2x2116/3313-rc55_6-14mil",
+      "material_id": "itera_mt40",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "2x2116/3313",
+      "glass_style": null,
+      "resin_content_percent": 55.6,
+      "datasheet_thickness_inch": 0.014,
+      "datasheet_thickness_mm": 0.356,
+      "nominal_thickness_um": 356.0,
+      "exact_inch_conversion_um": 355.6,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.54,
+      "df_at_10ghz": 0.0032,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.54,
+          "df": 0.0032
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true
+    },
+    {
+      "id": "itera_mt40-core-3x2116-rc57_0-16mil",
+      "material_id": "itera_mt40",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "3x2116",
+      "glass_style": null,
+      "resin_content_percent": 57.0,
+      "datasheet_thickness_inch": 0.016,
+      "datasheet_thickness_mm": 0.406,
+      "nominal_thickness_um": 406.0,
+      "exact_inch_conversion_um": 406.4,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.5,
+      "df_at_10ghz": 0.0031,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.5,
+          "df": 0.0031
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 1,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true
+    },
+    {
+      "id": "itera_mt40-core-2x3313/2x2116-rc55_7-18mil",
+      "material_id": "itera_mt40",
+      "kind": "core",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "2x3313/2x2116",
+      "glass_style": null,
+      "resin_content_percent": 55.7,
+      "datasheet_thickness_inch": 0.018,
+      "datasheet_thickness_mm": 0.457,
+      "nominal_thickness_um": 457.0,
+      "exact_inch_conversion_um": 457.2,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": "not explicitly specified in construction-table heading",
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.54,
+      "df_at_10ghz": 0.0032,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.54,
+          "df": 0.0032
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.54,
+          "df": 0.0032
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 2,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": true
+    },
+    {
+      "id": "itera_mt40-prepreg-1067-rc65_5-2mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 65.5,
+      "datasheet_thickness_inch": 0.002,
+      "datasheet_thickness_mm": 0.051,
+      "nominal_thickness_um": 51.0,
+      "exact_inch_conversion_um": 50.8,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.3,
+      "df_at_10ghz": 0.0026,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.3,
+          "df": 0.0026
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.3,
+          "df": 0.0026
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.3,
+          "df": 0.0026
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.3,
+          "df": 0.0026
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.3,
+          "df": 0.0026
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1035-rc67_0-2.2mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1035",
+      "glass_style": "1035",
+      "resin_content_percent": 67.0,
+      "datasheet_thickness_inch": 0.0022,
+      "datasheet_thickness_mm": 0.056,
+      "nominal_thickness_um": 56.0,
+      "exact_inch_conversion_um": 55.88,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.26,
+      "df_at_10ghz": 0.0025,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.26,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.26,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.26,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.26,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.26,
+          "df": 0.0025
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1067-rc69_0-2.4mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 69.0,
+      "datasheet_thickness_inch": 0.0024,
+      "datasheet_thickness_mm": 0.061,
+      "nominal_thickness_um": 61.0,
+      "exact_inch_conversion_um": 60.96,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.22,
+      "df_at_10ghz": 0.0024,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.22,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.22,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.22,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.22,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.22,
+          "df": 0.0024
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1067-rc72_0-2.6mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 72.0,
+      "datasheet_thickness_inch": 0.0026,
+      "datasheet_thickness_mm": 0.066,
+      "nominal_thickness_um": 66.0,
+      "exact_inch_conversion_um": 66.04,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.15,
+      "df_at_10ghz": 0.0022,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.15,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.15,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.15,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.15,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.15,
+          "df": 0.0022
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1035-rc73_0-2.7mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1035",
+      "glass_style": "1035",
+      "resin_content_percent": 73.0,
+      "datasheet_thickness_inch": 0.0027,
+      "datasheet_thickness_mm": 0.069,
+      "nominal_thickness_um": 69.0,
+      "exact_inch_conversion_um": 68.58,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.12,
+      "df_at_10ghz": 0.0022,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.12,
+          "df": 0.0022
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1067-rc76_0-3.2mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1067",
+      "glass_style": "1067",
+      "resin_content_percent": 76.0,
+      "datasheet_thickness_inch": 0.0032,
+      "datasheet_thickness_mm": 0.081,
+      "nominal_thickness_um": 81.0,
+      "exact_inch_conversion_um": 81.28,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.05,
+      "df_at_10ghz": 0.002,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.05,
+          "df": 0.002
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.05,
+          "df": 0.002
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.05,
+          "df": 0.002
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.05,
+          "df": 0.002
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.05,
+          "df": 0.002
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": false,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1086-rc65_0-3.5mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1086",
+      "glass_style": "1086",
+      "resin_content_percent": 65.0,
+      "datasheet_thickness_inch": 0.0035,
+      "datasheet_thickness_mm": 0.089,
+      "nominal_thickness_um": 89.0,
+      "exact_inch_conversion_um": 88.9,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.31,
+      "df_at_10ghz": 0.0027,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.31,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.31,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.31,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.31,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.31,
+          "df": 0.0027
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1080-rc70_0-3.7mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1080",
+      "glass_style": "1080",
+      "resin_content_percent": 70.0,
+      "datasheet_thickness_inch": 0.0037,
+      "datasheet_thickness_mm": 0.094,
+      "nominal_thickness_um": 94.0,
+      "exact_inch_conversion_um": 93.98,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.19,
+      "df_at_10ghz": 0.0024,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.19,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.19,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.19,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.19,
+          "df": 0.0024
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.19,
+          "df": 0.0024
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1086-rc68_0-3.9mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1086",
+      "glass_style": "1086",
+      "resin_content_percent": 68.0,
+      "datasheet_thickness_inch": 0.0039,
+      "datasheet_thickness_mm": 0.099,
+      "nominal_thickness_um": 99.0,
+      "exact_inch_conversion_um": 99.06,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.24,
+      "df_at_10ghz": 0.0025,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.24,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.24,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.24,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.24,
+          "df": 0.0025
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.24,
+          "df": 0.0025
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-3313-rc57_0-4.3mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "3313",
+      "glass_style": "3313",
+      "resin_content_percent": 57.0,
+      "datasheet_thickness_inch": 0.0043,
+      "datasheet_thickness_mm": 0.109,
+      "nominal_thickness_um": 109.0,
+      "exact_inch_conversion_um": 109.22,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.5,
+      "df_at_10ghz": 0.0031,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.5,
+          "df": 0.0031
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.5,
+          "df": 0.0031
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1078-rc73_0-4.3mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1078",
+      "glass_style": "1078",
+      "resin_content_percent": 73.0,
+      "datasheet_thickness_inch": 0.0043,
+      "datasheet_thickness_mm": 0.109,
+      "nominal_thickness_um": 109.0,
+      "exact_inch_conversion_um": 109.22,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.12,
+      "df_at_10ghz": 0.0022,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.12,
+          "df": 0.0022
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.12,
+          "df": 0.0022
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1086-rc71_0-4.4mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1086",
+      "glass_style": "1086",
+      "resin_content_percent": 71.0,
+      "datasheet_thickness_inch": 0.0044,
+      "datasheet_thickness_mm": 0.112,
+      "nominal_thickness_um": 112.0,
+      "exact_inch_conversion_um": 111.76,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.16,
+      "df_at_10ghz": 0.0023,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.16,
+          "df": 0.0023
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.16,
+          "df": 0.0023
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.16,
+          "df": 0.0023
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.16,
+          "df": 0.0023
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.16,
+          "df": 0.0023
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1080-rc75_0-4.6mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1080",
+      "glass_style": "1080",
+      "resin_content_percent": 75.0,
+      "datasheet_thickness_inch": 0.0046,
+      "datasheet_thickness_mm": 0.117,
+      "nominal_thickness_um": 117.0,
+      "exact_inch_conversion_um": 116.84,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.08,
+      "df_at_10ghz": 0.0021,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.08,
+          "df": 0.0021
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-1078-rc75_0-4.7mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "1078",
+      "glass_style": "1078",
+      "resin_content_percent": 75.0,
+      "datasheet_thickness_inch": 0.0047,
+      "datasheet_thickness_mm": 0.119,
+      "nominal_thickness_um": 119.0,
+      "exact_inch_conversion_um": 119.38,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.08,
+      "df_at_10ghz": 0.0021,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.08,
+          "df": 0.0021
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.08,
+          "df": 0.0021
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-3313-rc61_0-4.8mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "3313",
+      "glass_style": "3313",
+      "resin_content_percent": 61.0,
+      "datasheet_thickness_inch": 0.0048,
+      "datasheet_thickness_mm": 0.122,
+      "nominal_thickness_um": 122.0,
+      "exact_inch_conversion_um": 121.92,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.41,
+      "df_at_10ghz": 0.0029,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.41,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.41,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.41,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.41,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.41,
+          "df": 0.0029
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-3313-rc64_0-5.3mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "3313",
+      "glass_style": "3313",
+      "resin_content_percent": 64.0,
+      "datasheet_thickness_inch": 0.0053,
+      "datasheet_thickness_mm": 0.135,
+      "nominal_thickness_um": 135.0,
+      "exact_inch_conversion_um": 134.62,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.34,
+      "df_at_10ghz": 0.0027,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.34,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.34,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.34,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.34,
+          "df": 0.0027
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.34,
+          "df": 0.0027
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-2116-rc59_0-5.7mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "2116",
+      "glass_style": "2116",
+      "resin_content_percent": 59.0,
+      "datasheet_thickness_inch": 0.0057,
+      "datasheet_thickness_mm": 0.145,
+      "nominal_thickness_um": 145.0,
+      "exact_inch_conversion_um": 144.78,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.45,
+      "df_at_10ghz": 0.003,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.45,
+          "df": 0.003
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.45,
+          "df": 0.003
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.45,
+          "df": 0.003
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.45,
+          "df": 0.003
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.45,
+          "df": 0.003
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    },
+    {
+      "id": "itera_mt40-prepreg-2116-rc62_0-6.3mil",
+      "material_id": "itera_mt40",
+      "kind": "prepreg",
+      "status": "confirmed_material_nominal",
+      "manufacturer_availability": "manufacturer_catalogued",
+      "jlc_supply_status": "unconfirmed",
+      "jlc_pressed_geometry_status": "unconfirmed",
+      "construction": "2116",
+      "glass_style": "2116",
+      "resin_content_percent": 62.0,
+      "datasheet_thickness_inch": 0.0063,
+      "datasheet_thickness_mm": 0.16,
+      "nominal_thickness_um": 160.0,
+      "exact_inch_conversion_um": 160.02,
+      "thickness_source_label": "Thickness (inch), Thickness (mm)",
+      "core_thickness_copper_inclusion": null,
+      "thickness_basis": "Manufacturer construction-table nominal; printed inch and metric values retained independently. Not a guaranteed JLC pressed ply thickness.",
+      "confirmed_pressed_thickness_um": null,
+      "press_test_copper_fill_percent": null,
+      "press_test_pressure_psi": null,
+      "press_test_temperature_c": null,
+      "press_test_copper_weight_oz": null,
+      "dk_at_10ghz": 3.38,
+      "df_at_10ghz": 0.0029,
+      "frequency_ghz": 10,
+      "frequency_data": [
+        {
+          "frequency_ghz": 2,
+          "dk": 3.38,
+          "df": 0.0028
+        },
+        {
+          "frequency_ghz": 5,
+          "dk": 3.38,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 10,
+          "dk": 3.38,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 15,
+          "dk": 3.38,
+          "df": 0.0029
+        },
+        {
+          "frequency_ghz": 20,
+          "dk": 3.38,
+          "df": 0.0029
+        }
+      ],
+      "electrical_values_basis": "Typical manufacturer construction values, not maximum losses or a JLC lot guarantee.",
+      "source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/i-tera-mt40__Dk_Df_Tables.pdf",
+      "source_snapshot": "itera-mt40-dkdf.pdf",
+      "source_page": 3,
+      "manufacturer_copper_oz_at_family_level": [
+        0.5,
+        1,
+        2
+      ],
+      "exact_construction_copper_matrix_confirmed": false,
+      "outer_range_3_5_to_8mil_nominal": true,
+      "core_range_300_to_500um": false
+    }
+  ],
+  "nominal_illustrations": [
+    {
+      "id": "astra-h107-core381-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "astra_mt77",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "astra_mt77-prepreg-1078-rc74_0-4.2mil"
+      ],
+      "core_component_id": "astra_mt77-core-core-rcNone-15mil",
+      "central_prepreg_component_ids": [
+        "astra_mt77-prepreg-1078-rc70_0-3.6mil",
+        "astra_mt77-prepreg-1078-rc70_0-3.6mil",
+        "astra_mt77-prepreg-1078-rc70_0-3.6mil"
+      ],
+      "outer_nominal_sum_um": 107.0,
+      "central_nominal_sum_um": 273.0,
+      "nominal_total_mm_excluding_mask": 1.599,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "astra-h128-core381-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "astra_mt77",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil"
+      ],
+      "core_component_id": "astra_mt77-core-core-rcNone-15mil",
+      "central_prepreg_component_ids": [
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1067-rc77_0-3.2mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil"
+      ],
+      "outer_nominal_sum_um": 128.0,
+      "central_nominal_sum_um": 209.0,
+      "nominal_total_mm_excluding_mask": 1.577,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "astra-h162-core381-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "astra_mt77",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "astra_mt77-prepreg-1067-rc77_0-3.2mil",
+        "astra_mt77-prepreg-1067-rc77_0-3.2mil"
+      ],
+      "core_component_id": "astra_mt77-core-core-rcNone-15mil",
+      "central_prepreg_component_ids": [
+        "astra_mt77-prepreg-1067-rc77_0-3.2mil",
+        "astra_mt77-prepreg-1067-rc77_0-3.2mil"
+      ],
+      "outer_nominal_sum_um": 162.0,
+      "central_nominal_sum_um": 162.0,
+      "nominal_total_mm_excluding_mask": 1.598,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "astra-h192-core318-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "astra_mt77",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil"
+      ],
+      "core_component_id": "astra_mt77-core-core-rcNone-12.5mil",
+      "central_prepreg_component_ids": [
+        "astra_mt77-prepreg-1078-rc74_0-4.2mil",
+        "astra_mt77-prepreg-1078-rc74_0-4.2mil"
+      ],
+      "outer_nominal_sum_um": 192.0,
+      "central_nominal_sum_um": 214.0,
+      "nominal_total_mm_excluding_mask": 1.584,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "astra-h192-core318-cu70",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "astra_mt77",
+      "copper_um": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "outer_prepreg_component_ids": [
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil"
+      ],
+      "core_component_id": "astra_mt77-core-core-rcNone-12.5mil",
+      "central_prepreg_component_ids": [
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil",
+        "astra_mt77-prepreg-1035-rc73_0-2.5mil"
+      ],
+      "outer_nominal_sum_um": 192.0,
+      "central_nominal_sum_um": 128.0,
+      "nominal_total_mm_excluding_mask": 1.568,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "itera-h119-core457-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "itera_mt40",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "itera_mt40-prepreg-1078-rc75_0-4.7mil"
+      ],
+      "core_component_id": "itera_mt40-core-2x3313/2x2116-rc55_7-18mil",
+      "central_prepreg_component_ids": [
+        "itera_mt40-prepreg-1086-rc68_0-3.9mil"
+      ],
+      "outer_nominal_sum_um": 119.0,
+      "central_nominal_sum_um": 99.0,
+      "nominal_total_mm_excluding_mask": 1.601,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "itera-h160-core356-cu35",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "itera_mt40",
+      "copper_um": [
+        35,
+        70,
+        70,
+        70,
+        70,
+        35
+      ],
+      "outer_prepreg_component_ids": [
+        "itera_mt40-prepreg-2116-rc62_0-6.3mil"
+      ],
+      "core_component_id": "itera_mt40-core-2x2116/3313-rc55_6-14mil",
+      "central_prepreg_component_ids": [
+        "itera_mt40-prepreg-1078-rc73_0-4.3mil",
+        "itera_mt40-prepreg-1078-rc73_0-4.3mil"
+      ],
+      "outer_nominal_sum_um": 160.0,
+      "central_nominal_sum_um": 218.0,
+      "nominal_total_mm_excluding_mask": 1.6,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    },
+    {
+      "id": "itera-h119-core406-cu70",
+      "status": "proposed_unconfirmed",
+      "manufacturer_materials_confirmed": true,
+      "jlc_supply_status": "unconfirmed",
+      "jlc_complete_6l_stack_status": "unconfirmed",
+      "material_id": "itera_mt40",
+      "copper_um": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "outer_prepreg_component_ids": [
+        "itera_mt40-prepreg-1078-rc75_0-4.7mil"
+      ],
+      "core_component_id": "itera_mt40-core-3x2116-rc57_0-16mil",
+      "central_prepreg_component_ids": [
+        "itera_mt40-prepreg-3313-rc64_0-5.3mil"
+      ],
+      "outer_nominal_sum_um": 119.0,
+      "central_nominal_sum_um": 135.0,
+      "nominal_total_mm_excluding_mask": 1.605,
+      "confirmed_pressed_outer_um": null,
+      "confirmed_finished_board_mm": null,
+      "nominal_sequence": "Cu / outer PP recipe / Cu / core / Cu / central PP recipe / Cu / core / Cu / reversed outer PP recipe / Cu",
+      "note": "Core catalogue thicknesses are assumed to describe dielectric in this nominal arithmetic; confirm copper inclusion with material supplier. Arithmetic illustration from catalogue nominals, not an approved stack or guaranteed pressed thickness. Nominal 70 um starting foil is not a finished minimum; no automatic JLC FR4 61 um substitution."
+    }
+  ],
+  "jlc_basis": {
+    "source_url": "https://jlcpcb.com/blog/low-df-materials-high-speed-pcb",
+    "source_additional_url": "https://jlcpcb.com/resources/pcb-design",
+    "claim": "JLC marketing names Isola and Astra MT77 and describes custom dielectric materials.",
+    "supply_status": "unconfirmed",
+    "missing": [
+      "Exact Isola SKU and lot availability",
+      "Core/glass/RC and nominal Cu70 combination",
+      "Prepreg final pressed thickness for board copper fill",
+      "Foil type and roughness for selected copper weight",
+      "Full 6-layer stack approval and quotation"
+    ]
+  },
+  "processing_limitations": {
+    "prepreg_table_heading": "Thickness (inch), Thickness (mm)",
+    "prepreg_table_pressed_label_present": false,
+    "prepreg_table_press_conditions_present": false,
+    "prepreg_copper_fill_condition": null,
+    "meaning": "Table nominals retained exactly; cannot infer final bond-line thickness from free arithmetic or convert manufacturer stock nominal into a JLC pressed guarantee.",
+    "astra_processing_source_url": "https://www.isola-group.com/wp-content/uploads/data-sheets/astra-mt77-laminate-and-prepreg_Processing_Guide_new.pdf",
+    "astra_processing_source_page": 3,
+    "astra_pressure_table_rows": [
+      {
+        "condition_as_printed": "<=1 oz, <=18 layers",
+        "pressure_psi": [
+          325,
+          375
+        ]
+      },
+      {
+        "condition_as_printed": ">1 oz copper, >18 layers",
+        "pressure_psi": [
+          350,
+          400
+        ]
+      }
+    ],
+    "astra_cure_options": [
+      {
+        "temperature_c": 190,
+        "minutes": 70
+      },
+      {
+        "temperature_c": 200,
+        "minutes": 60
+      }
+    ],
+    "astra_resin_flow_window_c": [
+      100,
+      140
+    ],
+    "astra_heat_ramp_c_per_min": [
+      3,
+      5
+    ],
+    "note": "Isola guide gives starting conditions and makes fabricator responsible for adjustments; these conditions are not tied to individual thickness rows or specified copper retention."
+  },
+  "global_notes": [
+    "Astra own prepreg exists; external bondply compatibility is not needed to form a same-family conditional proposal.",
+    "At 8, 12.9, and 16 GHz there is no exact tabulated point. Construction tables show 2/5/10/15/20 GHz; an interpolation or nearest-point use must be labelled as a modelling assumption.",
+    "Rz JIS <=2.5 um is a foil family roughness specification, not RMS. It must not be inserted directly as RMS into a conductor-loss correction.",
+    "Copper35/70 availability is manufacturer family offering only. No particular construction/RC/foil-weight matrix, JLC stock, pressed thickness, or full stack quote is established.",
+    "Printed inch/mm rounding is preserved. Core508um is near but outside the requested strict 300-500um window; do not silently make it 500um.",
+    "The solver and factory_catalog.json were not changed by this research."
+  ]
+}
